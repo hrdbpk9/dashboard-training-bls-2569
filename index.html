@@ -259,7 +259,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
     <div class="kpi-card accent"><div class="kpi-ring"></div>
       <div class="kpi-label">ลงทะเบียนแล้ว</div>
       <div class="kpi-value" id="kpiTotal">—</div>
-      <div class="kpi-foot" id="kpiTotalFoot">จาก 16 รอบ กรกฎาคม 2569</div>
+      <div class="kpi-foot" id="kpiTotalFoot">จาก 18 รอบ กรกฎาคม-สิงหาคม 2569</div>
     </div>
 
 
@@ -275,7 +275,7 @@ var o=[];var l=Array.isArray(e);for(f=n.s.c;f<=n.e.c;++f)s[f]=ya(f);for(var c=n.
     <div class="panel">
       <div class="panel-header">
         <h2>จำนวนผู้เข้าอบรมแต่ละรอบ</h2>
-        <span class="ph-sub">16 รอบ · กรกฎาคม 2569</span>
+        <span class="ph-sub">18 รอบ · กรกฎาคม-สิงหาคม 2569</span>
       </div>
       <div class="panel-body">
         <div id="sessGridContainer"><div class="state-msg"><div class="spinner-lg"></div><p>กำลังโหลดข้อมูล...</p></div></div>
@@ -357,7 +357,9 @@ const SESSIONS = [
   { id: 'S13', date: '21 ก.ค. 2569', time: 'บ่าย (14.00-16.00)' },
   { id: 'S14', date: '22 ก.ค. 2569', time: 'เช้า (9.00-11.00)' },
   { id: 'S15', date: '27 ก.ค. 2569', time: 'เช้า (9.00-11.00)' },
-  { id: 'S16', date: '27 ก.ค. 2569', time: 'บ่าย (14.00-16.00)' }
+  { id: 'S16', date: '27 ก.ค. 2569', time: 'บ่าย (14.00-16.00)' },
+  { id: 'S17', date: '19 ส.ค. 2569', time: 'บ่าย (14.00-16.00)' },
+  { id: 'S18', date: '26 ส.ค. 2569', time: 'บ่าย (14.00-16.00)' }
 ];
 // ไม่มี limit ที่นั่ง — แสดงจำนวนจริงที่ลงทะเบียนได้เลย
 
@@ -492,7 +494,7 @@ function processData(rows) {
 
 function renderKpis(totalRegistered, sessionCounts) {
   el('kpiTotal').innerHTML = `${totalRegistered} <span class="unit">คน</span>`;
-  el('kpiTotalFoot').textContent = `จาก 16 รอบ กรกฎาคม 2569`;
+  el('kpiTotalFoot').textContent = `จาก 18 รอบ กรกฎาคม-สิงหาคม 2569`;
 }
 
 function renderSessionGrid(sessionCounts) {
